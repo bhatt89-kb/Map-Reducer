@@ -1,0 +1,5 @@
+input_records,blocks_created,unique_records,duplicates_detected,execution_time_sec,throughput_rec_per_sec
+10000,10445,8000,2000,7.27,1375.6
+25000,21691,20000,5000,9.0,2778.4
+50000,37360,40000,10000,17.26,2897.0
+100000,60528,80000,20000,36.75,2721.0

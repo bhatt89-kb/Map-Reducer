@@ -1,0 +1,15 @@
+=== Multi-Key MapReduce Duplicate Detection Summary ===
+Total Input Records   : 50,000
+Total Blocks Created  : 37,360
+Unique Clean Records  : 40,000
+Exact Duplicates Found: 5,026
+Fuzzy Duplicates Found: 4,974
+Total Duplicates      : 10,000
+Execution Time        : 37.40 seconds
+
+=== Hadoop Streaming Job Counters ===
+  - Blocks_Evaluated: 37,360
+  - Mapper_Records_Processed: 50,000
+  - Raw_Exact_Duplicate_Hits: 10,026
+  - Raw_Fuzzy_Duplicate_Hits: 6,986
+  - Raw_Unique_Pass_Hits: 82,988
